@@ -25,6 +25,7 @@ h2. TCP/IP 통신 함수 사용 순서
     * accept() : 클라이언트의 접속 요청 대기 및 허락, 클라이언트와 통신하기 위한 socket생성 (client socket)
     * read()/write() : client socket()으로 데이터 송신/수신
     * close() : client socket()을 소멸
+
 mafia 프로그램의 경우, 여러 사용자가 동시에 서버에 접근 할 수 있어야하기때문에 멀티 쓰레드를 사용하여 사용자별 client socket을 관리해야한다.
 
 * Client
