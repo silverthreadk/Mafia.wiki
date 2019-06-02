@@ -1,4 +1,4 @@
-h2. 소켓 설명
+## 소켓 설명
 socket() 함수는 소켓을 만들어서 반환
 * 헤더
     * #include <sys/types>
@@ -17,7 +17,7 @@ socket() 함수는 소켓을 만들어서 반환
 * 반환
     * 소켓 식별자를 반환하며, 실패 시 -1을 반환한다.
 
-h2. TCP/IP 통신 함수 사용 순서
+## TCP/IP 통신 함수 사용 순서
 * Server
     * socket() : 소켓 생성
     * bind() : 생성한 socker을 server socket으로 등록
